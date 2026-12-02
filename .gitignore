@@ -1,7 +1,33 @@
 # Secrets / local config
-.env
+.local
+
+# dependencies
+node_modules/
+# Next.js build output
+.next/
+out/
+
+# environment files (secrets)
+.env*
+!.env.example
+
+# local uploads and database files
+uploads/
+*.db
+
+# Vercel
+.vercel
+
+# test reports
+playwright-report/
+test-results/
+coverage/
+
 # OS / editor
 .vscode/
-.DS_Store
 .idea/
+.DS_Store
 Thumbs.db
+
+# CareerFlow AI is its own nested git repository
+Chapter_03.5_JobFit/CareerFlowAI/
